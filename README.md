@@ -9,3 +9,4 @@ A collaborative learning repository for VLSI design, documentation and Verilog p
 
 ## Author
 B Shreehari S Bhat
+- Practised advanced Git commands
